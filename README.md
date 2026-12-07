@@ -11,7 +11,7 @@
   </a>
 </p>
 
-<img src="https://i.pinimg.com/originals/22/16/5b/22165b850f5da24a7c5114fa99e411b2.gif" alt="Banner" width="100%" />
+<img src="[https://i.pinimg.com/originals/22/16/5b/22165b850f5da24a7c5114fa99e411b2.gif](https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExeG04ODZpdHprd2gxemp3YTk2OThjaXdhb25lMmVsNnN3eWI5cWRzaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/2zoFg7OGkcS82CPK44/giphy.gif)" alt="Banner" width="100%" />
 
 ## 📌 About Me
 
