@@ -38,25 +38,25 @@ Outside of coding, I run **DoNn Lappy**, where I buy, test, maintain, upgrade, a
 ### Programming & Scripting
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,php&theme=dark" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=php, python, js&theme=dark" alt="Programming Languages" />
 </p>
 
 ### Frontend
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,vue,tailwind&theme=dark" alt="Frontend" />
+  <img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="Frontend" />
 </p>
 
 ### Backend & Database
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,mysql,mongodb&theme=dark" alt="Backend and Database" />
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="Backend and Database" />
 </p>
 
 ### Development Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,figma,vite,git,github&theme=dark" alt="Development Tools" />
+  <img src="https://skillicons.dev/icons?i=vscode,figma,git,github&theme=dark" alt="Development Tools" />
 </p>
 
 ### Hardware & Diagnostics
