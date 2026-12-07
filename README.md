@@ -11,7 +11,7 @@
   </a>
 </p>
 
-<img src="https://giphy.com/gifs/the-it-crowd-DUtVdGeIU8lmo" alt="The IT Crowd" width="400">
+<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXBmemJmaGxpa2c3M283eGIyMzNueXpva3p5dHpmcTF5eXZkaXZ5cSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/DUtVdGeIU8lmo/giphy.gif" alt="The IT Crowd" width="100%">
 
 ## 📌 About Me
 
