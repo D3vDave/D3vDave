@@ -38,7 +38,7 @@ Outside of coding, I run **DoNn Lappy**, where I buy, test, maintain, upgrade, a
 ### Programming & Scripting
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php, python, js &theme=dark" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=php,py,js&theme=dark" alt="Programming Languages" />
 </p>
 
 ### Frontend
