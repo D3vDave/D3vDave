@@ -2,7 +2,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Dave%20Arzaga&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=IT%20Student%20%7C%20Tech%20Enthusiast&descSize=18&descAlignY=55&textBg=false" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Powered+by+curiosity%2C+sustained+by+profit." alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Bridging+technical+execution%2C+and+business+value." alt="Typing introduction" />
 </p>
 
 <p align="center">
